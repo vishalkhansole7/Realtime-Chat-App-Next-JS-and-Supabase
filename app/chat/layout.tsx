@@ -204,7 +204,7 @@ function ChatLayoutContent({ children }: { children: React.ReactNode }) {
             <Search className="w-4 h-4 text-zinc-500 absolute left-3 top-2.5" />
             <input
               type="text"
-              placeholder="Search students..."
+              placeholder="Search Users..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               className="w-full pl-9 pr-4 py-2 bg-zinc-800/60 border border-zinc-700/60 rounded-xl text-xs placeholder-zinc-500 text-white focus:outline-none focus:border-indigo-500"
